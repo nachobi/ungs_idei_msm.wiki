@@ -1,6 +1,33 @@
-## PROYECTO OPTIMIZACION EN ALGORITMOS DE RUTEO EN REDES MALLADAS 
+## PROYECTO OPTIMIZACION EN ALGORITMOS DE RUTEO EN REDES AD HOC 
 
 ### INTRODUCCION
+### NOTAS PRELIMINARES
+
+### REDES AD HOC
+Estas redes están formadas por un conjunto de dispositivos (computadoras, teléfonos móviles) conectados en forma inalámbrica entre sí. La principal característica que diferencia a este tipo de redes, es que no hay un único punto de acceso, sino que cada dispositivo está conectado directamente con N dispositivos en la red. De esta manera un nodo de la red puede enviar un mensaje a cualquier otro nodo, aun cuando no esté conectado directamente con dicho nodo. Cuando los nodos son móviles estas redes se denominan MANETs (Mobile Ad hoc NETworks).
+
+
+### ENTORNO DEL PROBLEMA
+En el presente trabajo asumimos que se dispone de una red ad hoc, en la cual desde un nodo se debe transferir un mensaje compuesto por un conjunto de datos a un nodo destino. El nodo destino actúa como receptor de múltiples nodos, y por lo tanto si los datos se procesaran en el nodo destino es posible que se agote la capacidad de procesamiento en el destino. Resulta conveniente que los datos sean procesados durante su transferencia a lo largo de los los nodos de la red ad hoc por los que el mensaje va pasando. Es decir, que se aprovecha la capacidad de procesamiento de los nodos intermedios, de manera que cuando el mensaje llega al nodo destino, ya se encuentra procesado. 
+
+Ejemplo:  Usaremos el siguiente ejemplo para clarificar la descripción del entorno del párrafo anterior: supongamos que contamos con una red mesh, donde algunos de sus nodos están ubicados en diferentes puntos de control automático vehicular que se encuentran distribuidos en distintos puntos de la vía pública. Cada uno de estos nodos posee una o varias cámaras que toman fotografías de las patentes de los automóviles que pasan. Las imágenes de las patentes, junto con otros datos (fecha, hora, ubicación) deben enviarse a un nodo destino, donde se almacenan en forma centralizada tanto las patentes (en modo texto) como los restantes datos registrados en el punto de control. Notar que en el nodo destino no se almacena la imagen, por lo tanto no es necesario transferirla.
+
+### FORMALIZACION 
+Un enfoque válido para formalizar el planteo del problema puede ser mediante redes de flujo. Podemos considerar que en cada nodo de la red tendremos que la suma de las entradas es igual a la suma de las salidas. Sin embargo, si el nodo realiza un procesamiento, la salida se verá alterada (idealmente se verá reducida). 
+
+### PLAN DE TRABAJO INICIAL
+
+### ETAPA 1
+Objetivo: encontrar el problema concreto a resolver
+1- Buscar bibliografía y analizarla -  duración: 3 semanas
+
+2- Encontrar palabras claves - duración: 2 días 
+
+3- Buscar 3 o 4 revistas / journals que traten en forma central el tema de ad hoc networks -  duración: 1 semana
+
+4- Buscar 3 o 4 conferencias que tengan como temática central las ad hoc networks - duración: 1 semana (en paralelo con tarea del punto 3)
+
+5- Definir 2 o 3 proyectos concretos alternativos y evaluar  - duración: 1 semana
 
 ### Posibles Referencias
 

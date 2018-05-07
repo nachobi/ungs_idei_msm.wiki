@@ -27,7 +27,7 @@ Objetivo: encontrar el problema concreto a resolver
 
 4- Buscar 3 o 4 conferencias que tengan como temática central las ad hoc networks - duración: 1 semana (en paralelo con tarea del punto 3)
 
-5- Definir 2 o 3 proyectos concretos alternativos y evaluar  - duración: 1 semana
+5- Formular y definir 2 o 3 proyectos concretos alternativos y evaluar su viabilidad  - duración: 3 semana
 
 ### Posibles Referencias
 

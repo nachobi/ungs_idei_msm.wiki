@@ -4,7 +4,7 @@
 ### NOTAS PRELIMINARES
 
 ### REDES AD HOC
-Estas redes están formadas por un conjunto de dispositivos (computadoras, teléfonos móviles) conectados en forma inalámbrica entre sí. La principal característica que diferencia a este tipo de redes, es que no hay un único punto de acceso, sino que cada dispositivo está conectado directamente con N dispositivos en la red. De esta manera un nodo de la red puede enviar un mensaje a cualquier otro nodo, aun cuando no esté conectado directamente con dicho nodo. Cuando los nodos son móviles estas redes se denominan MANETs (Mobile Ad hoc NETworks).
+Estas redes están formadas por un conjunto de dispositivos (computadoras, teléfonos móviles) conectados en forma inalámbrica entre sí. La principal característica que diferencia a este tipo de redes, es que no hay un único punto de acceso, sino que cada dispositivo está conectado directamente con N [MARCE: esto no es fijo, cada dispositivo puede estar conectado a distinto número de vecinos] dispositivos en la red. De esta manera un nodo de la red puede enviar un mensaje a cualquier otro nodo, aun cuando no esté conectado directamente con dicho nodo. Cuando los nodos son móviles estas redes se denominan MANETs (Mobile Ad hoc NETworks).
 
 
 ### ENTORNO DEL PROBLEMA
@@ -15,19 +15,20 @@ Ejemplo:  Usaremos el siguiente ejemplo para clarificar la descripción del ento
 ### FORMALIZACION 
 Un enfoque válido para formalizar el planteo del problema puede ser mediante redes de flujo. Podemos considerar que en cada nodo de la red tendremos que la suma de las entradas es igual a la suma de las salidas. Sin embargo, si el nodo realiza un procesamiento, la salida se verá alterada (idealmente se verá reducida). 
 
-### PLAN DE TRABAJO INICIAL
+### PLAN DE TRABAJO  [comienzo con discusiones: 2018-may-03]
 
-### ETAPA 1
+#### ETAPA 1 [comienzo: 2018-may-10]
 Objetivo: encontrar el problema concreto a resolver
-1- Buscar bibliografía y analizarla -  duración: 3 semanas
 
-2- Encontrar palabras claves - duración: 2 días 
+1. Buscar bibliografía y analizarla  [3 semanas]
+   * Encontrar palabras claves
+   * Buscar 3 o 4 revistas / journals que traten en forma central el tema de ad hoc networks
+   * Buscar 3 o 4 conferencias que tengan como temática central las ad hoc networks
 
-3- Buscar 3 o 4 revistas / journals que traten en forma central el tema de ad hoc networks -  duración: 1 semana
+1. Formular y definir 2 o 3 proyectos concretos alternativos y evaluar su viabilidad  [1 semana, lo charlamos el jueves]
 
-4- Buscar 3 o 4 conferencias que tengan como temática central las ad hoc networks - duración: 1 semana (en paralelo con tarea del punto 3)
-
-5- Formular y definir 2 o 3 proyectos concretos alternativos y evaluar su viabilidad  - duración: 3 semana
+### Scratch pad
+Alexis, 2018-may-04: De los de como funciona skype pudiste ver algo?
 
 ### Posibles Referencias
 

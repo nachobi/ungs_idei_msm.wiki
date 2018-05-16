@@ -37,3 +37,5 @@ Alexis, 2018-may-04: De los de como funciona skype pudiste ver algo?
 ### Posibles Palabras claves
 [Wireless Ad-Hoc Networks](https://ieeexplore.ieee.org/search/searchresult.jsp?matchBoolean=true&queryText=%22Index%20Terms%22:.QT.wireless%20ad%20hoc%20networks.QT.&newsearch=true)
 
+### Conferencias del area
+ 2007 IEEE Wireless Communications and Networking Conference[2007 IEEE Wireless Communications and Networking Conference](https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4204175)

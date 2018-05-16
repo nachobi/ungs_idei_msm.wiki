@@ -35,5 +35,5 @@ Alexis, 2018-may-04: De los de como funciona skype pudiste ver algo?
 [Optimal resource allocation in wireless ad hoc networks: a price-based approach](https://ieeexplore.ieee.org/abstract/document/1599404/)
 
 ### Posibles Palabras claves
-wireless ad hoc networks
+[Wireless Ad-Hoc Networks](https://ieeexplore.ieee.org/search/searchresult.jsp?matchBoolean=true&queryText=%22Index%20Terms%22:.QT.wireless%20ad%20hoc%20networks.QT.&newsearch=true)
 

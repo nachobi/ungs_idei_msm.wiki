@@ -40,7 +40,7 @@ Alexis, 2018-may-04: De los de como funciona skype pudiste ver algo?
 ### Conferencias del area
  [2007 IEEE Wireless Communications and Networking Conference](https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4204175)
 
-ADHOCNETS 2014
+
 [ADHOCNETS 2014](http://archive.adhocnets.org/2014/show/home)
 
 [Mobicom 2017](https://sigmobile.org/mobicom/2017/)

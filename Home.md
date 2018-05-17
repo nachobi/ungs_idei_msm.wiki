@@ -39,6 +39,8 @@ Alexis, 2018-may-04: De los de como funciona skype pudiste ver algo?
 
 ### Conferencias del area
  [2007 IEEE Wireless Communications and Networking Conference](https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4204175)
+[Mobicom 2017](https://sigmobile.org/mobicom/2017/)
+
 ### Bibliografia
 [Ad Hoc Networks: A Statistical Perspective, Prakash,Dutta  2018](https://books.google.com.ar/books?hl=en&lr=&id=EFBUDwAAQBAJ&oi=fnd&pg=PR6&dq=Ad+Hoc+Networks:+A+Statistical+Perspective&ots=0vnmiHD8VH&sig=rJm6pqxeu3HO0j6u4hUCSh_yKJY#v=onepage&q=Ad%20Hoc%20Networks%3A%20A%20Statistical%20Perspective&f=false)
 journals

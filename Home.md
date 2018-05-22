@@ -65,5 +65,13 @@ notas interesantes
 ### Algunos papers que pasan cerca
 
 [Adaptive Compression of Slowly Varying Images Transmitted over Wireless Sensor ](https://academic.microsoft.com/#/detail/2089367508)
+
 ABSTRACT
+
 _In this article a scheme for image transmission over Wireless Sensor Networks (WSN) with an adaptive compression factor is introduced. The proposed control architecture affects the quality of the transmitted images according to: (a) the traffic load within the network and (b) the level of details contained in an image frame. Given an approximate transmission period, the adaptive compression mechanism applies Quad Tree Decomposition (QTD) with a varying decomposition compression factor based on a gradient adaptive approach. For the initialization of the proposed control scheme, the desired a priori maximum bound for the transmission time delay is being set, while a tradeoff among the quality of the decomposed image frame and the time needed for completing the transmission of the frame should be taken under consideration. Based on the proposed control mechanism, the quality of the slowly varying transmitted image frames is adaptively deviated based on the measured time delay in the transmission. The efficacy of the adaptive compression control scheme is validated through extended experimental results._
+
+[Improving Ad Hoc Network Performances by Estimating Available Bandwidth](https://academic.microsoft.com/#/detail/2388675525)
+
+ABSTRACT
+
+_The term bandwidth refers to the data rate that a network link or a network path can transfer. Bandwidth is one of the guarantee attribute to measure the performance of the network. Measuring available bandwidth in ad hoc networks is a challenging issue in Mobile Ad hoc Network (MANET). In this paper, the new technique is proposed to evaluate the accurate available bandwidth in ad hoc networks. This technique considers reducing backoff time, node's and link's capability. By these network flows, the amount of bandwidth is wasted. Estimating accurate available bandwidth allows a node to make an optimal decision before sending a packet in networks._

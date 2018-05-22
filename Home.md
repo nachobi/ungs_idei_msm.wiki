@@ -58,6 +58,6 @@ notas interesantes
 ### SOFTWARE
 [OMNet++](https://www.omnetpp.org/)
 
-### Paper para leer [Paper para leer](https://drive.google.com/file/d/1hONtpd_1j0D8JBjm2-cWEsIakZ2woR3o/view?usp=sharing)
+### [Paper para leer](https://drive.google.com/file/d/1hONtpd_1j0D8JBjm2-cWEsIakZ2woR3o/view?usp=sharing)
 
-[Divisible Load Theory](https://www.hindawi.com/journals/mpe/2014/460354/)
+### [Divisible Load Theory](https://www.hindawi.com/journals/mpe/2014/460354/)

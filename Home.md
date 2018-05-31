@@ -60,7 +60,7 @@ notas interesantes
 
 ### [Paper para leer](https://drive.google.com/file/d/1hONtpd_1j0D8JBjm2-cWEsIakZ2woR3o/view?usp=sharing)
 
-### [Resumen borrador del Paper](“compress-then-analyze”)
+### [Resumen del paper (Draft & InProgress)](https://docs.google.com/document/d/1PnXkINZhaXAANFtFKwhf68OKOJjfo7COTVPaVOjR4r0/edit)
 
 ### [Divisible Load Theory](https://www.hindawi.com/journals/mpe/2014/460354/)
 

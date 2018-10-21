@@ -30,6 +30,8 @@ Objetivo: encontrar el problema concreto a resolver
 ### Scratch pad
 Alexis, 2018-may-04: De los de como funciona skype pudiste ver algo?
 
+Primer draft del [Problema](https://github.com/nachobi/ungs_idei_msm/wiki/Problema)
+
 ### Posibles Referencias
 
 [Optimal resource allocation in wireless ad hoc networks: a price-based approach](https://ieeexplore.ieee.org/abstract/document/1599404/)
@@ -60,7 +62,7 @@ notas interesantes
 
 ### [Paper para leer](https://drive.google.com/file/d/1hONtpd_1j0D8JBjm2-cWEsIakZ2woR3o/view?usp=sharing)
 
-### [Resumen del paper (Draft & InProgress)](https://docs.google.com/document/d/1PnXkINZhaXAANFtFKwhf68OKOJjfo7COTVPaVOjR4r0/edit)
+* [Resumen del paper (Draft & InProgress)](https://docs.google.com/document/d/1PnXkINZhaXAANFtFKwhf68OKOJjfo7COTVPaVOjR4r0/edit)
 
 ### [Divisible Load Theory](https://www.hindawi.com/journals/mpe/2014/460354/)
 

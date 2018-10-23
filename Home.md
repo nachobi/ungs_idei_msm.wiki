@@ -72,6 +72,9 @@ notas interesantes
 [Wireless sensor networks: A survey](https://ac.els-cdn.com/S1389128601003024/1-s2.0-S1389128601003024-main.pdf?_tid=3ac164d2-b187-4dcf-a147-cd112f812f06&acdnat=1540317189_0995c41535362af3c4103a5192a89473)
 Tipo de Paper: Foundations (muy citado: 19K)
 
+[Routing protocols for wireless sensor networks: What the literature says?](https://www.sciencedirect.com/science/article/pii/S1110016816302125?via%3Dihub)
+Tipo de Paper: Routing en mesh
+
 [Adaptive Compression of Slowly Varying Images Transmitted over Wireless Sensor ](https://academic.microsoft.com/#/detail/2089367508)
 
 ABSTRACT

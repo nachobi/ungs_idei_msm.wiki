@@ -69,7 +69,7 @@ notas interesantes
 ### Algunos papers que pasan cerca
 
 Tipo de Paper: Foundations (muy citado: 19K)
-
+[Wireless sensor network: a survey](https://ac.els-cdn.com/S1389128601003024/1-s2.0-S1389128601003024-main.pdf?_tid=3ac164d2-b187-4dcf-a147-cd112f812f06&acdnat=1540317189_0995c41535362af3c4103a5192a89473)
 [Wireless sensor networks: a survey]
 (https://ac.els-cdn.com/S1389128601003024/1-s2.0-S1389128601003024-main.pdf?_tid=3ac164d2-b187-4dcf-a147-cd112f812f06&acdnat=1540317189_0995c41535362af3c4103a5192a89473)
 

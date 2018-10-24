@@ -67,7 +67,9 @@ notas interesantes
 ### [Divisible Load Theory](https://www.hindawi.com/journals/mpe/2014/460354/)
 
 ### Algunos papers que pasan cerca
-Los estoy dividiendo en 2 areas: Foundations (papers que aparentan ser clasicos) y Routing (proponen algun algoritmode ruteo en redes mesh)
+Los papers estan divididos en 2 areas: 
+***** **Foundations** (papers que aparentan ser clasicos) ****
+***** **Routing** (tratan algoritmos de ruteo en redes mesh)****
 
 
 [Wireless sensor networks: A survey](https://ac.els-cdn.com/S1389128601003024/1-s2.0-S1389128601003024-main.pdf?_tid=3ac164d2-b187-4dcf-a147-cd112f812f06&acdnat=1540317189_0995c41535362af3c4103a5192a89473)

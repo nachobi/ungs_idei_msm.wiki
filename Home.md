@@ -38,6 +38,7 @@ Primer draft del [Problema](https://github.com/nachobi/ungs_idei_msm/wiki/Proble
 
 ### Posibles Palabras claves
 [Wireless Ad-Hoc Networks](https://ieeexplore.ieee.org/search/searchresult.jsp?matchBoolean=true&queryText=%22Index%20Terms%22:.QT.wireless%20ad%20hoc%20networks.QT.&newsearch=true)
+In transit processing
 
 ### Conferencias del area
  [2007 IEEE Wireless Communications and Networking Conference](https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4204175)
@@ -69,9 +70,16 @@ notas interesantes
 ### Algunos papers que pasan cerca
 Los papers estan divididos en 2 areas: 
 
-***** **Foundations** (papers que aparentan ser clasicos) ****
+ **Foundations** (papers que aparentan ser clasicos) 
 
-***** **Routing** (tratan algoritmos de ruteo en redes mesh)****
+ **Routing** (tratan algoritmos de ruteo en redes mesh)
+
+Papers pendientes de ser buscados (sci-hub no funciona bien)
+
+
+* Experiments with in-transit processing for data intensive grid workflows
+
+* Combining in-situ and in-transit processing to enable extreme-scale scientific analysis
 
 
 [Wireless sensor networks: A survey](https://ac.els-cdn.com/S1389128601003024/1-s2.0-S1389128601003024-main.pdf?_tid=3ac164d2-b187-4dcf-a147-cd112f812f06&acdnat=1540317189_0995c41535362af3c4103a5192a89473)

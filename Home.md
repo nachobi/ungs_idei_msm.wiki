@@ -84,6 +84,10 @@ _----------------_
 
 [Using Multiple Metrics with the Optimized Link State Routing Protocol for Wireless Mesh Networks](https://pdfs.semanticscholar.org/c747/d714753cea3bdb271383b8d9f326c5a96184.pdf)
 
+Tipo de Paper: Routing en mesh
+
+_Este paper resulta interesante porque trata diferentes metricas a optimizar al diseñar un algoritmo de ruteo en redes mesh: less delay, Expected transmission count, minimum loss. Aun no tengo claro si el objetivo de nuestro algoritmo es less delay, o "maximizar el procesamiento durante el trayecto sin alargar el camino". Deberiamos encontrar una forma de obtener la metrica que queremos optimizar_
+
 [Adaptive Compression of Slowly Varying Images Transmitted over Wireless Sensor ](https://academic.microsoft.com/#/detail/2089367508)
 
 ABSTRACT

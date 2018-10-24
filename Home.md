@@ -68,7 +68,9 @@ notas interesantes
 
 ### Algunos papers que pasan cerca
 Los papers estan divididos en 2 areas: 
+
 ***** **Foundations** (papers que aparentan ser clasicos) ****
+
 ***** **Routing** (tratan algoritmos de ruteo en redes mesh)****
 
 
